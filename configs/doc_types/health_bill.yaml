@@ -1,0 +1,7 @@
+name: health_bill
+description: Itemised hospital bill checked against a health insurance policy
+schema_model: claimcheck.schemas.Bill
+reference_files:
+  - data/reference/irdai_non_payable_items.csv
+  - data/reference/arogya_sanjeevani_limits.yaml
+status: active

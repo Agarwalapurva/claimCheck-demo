@@ -1,0 +1,16 @@
+# Keep secrets, private policy text, bills and dev clutter out of the image.
+.env
+.env.*
+data/private/
+data/synthetic/
+eval/
+tests/
+scripts/
+.venv/
+.git/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+.vscode/
+*.md
+setup.bat

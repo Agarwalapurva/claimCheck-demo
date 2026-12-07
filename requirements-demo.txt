@@ -1,0 +1,4 @@
+# Extra packages for the Hugging Face Spaces demo (Dockerfile target "demo").
+-r requirements.txt
+gradio==6.32.0
+huggingface_hub==1.33.0

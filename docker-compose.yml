@@ -1,0 +1,66 @@
+# ClaimCheck: API + worker(s) + PostgreSQL (database and job queue).
+#   docker compose up --build              start everything (API on http://localhost:8000/docs)
+#   docker compose up --scale worker=2     more workers; SKIP LOCKED keeps them apart
+#   docker compose down                    stop (add -v to also delete the database volume)
+# Needs .env with GROQ_API_KEY for the worker. The policy clause file is mounted read-only
+# from data/private/clauses; without it, reports use template sentences instead of quotes.
+
+x-database-url: &database-url
+  DATABASE_URL: postgresql+psycopg://claimcheck:${POSTGRES_PASSWORD:-claimcheck_local}@postgres:5432/claimcheck
+
+services:
+  postgres:
+    image: postgres:16
+    environment:
+      POSTGRES_USER: claimcheck
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-claimcheck_local}
+      POSTGRES_DB: claimcheck
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U claimcheck -d claimcheck"]
+      interval: 3s
+      timeout: 3s
+      retries: 20
+    # no published port: only the api and worker containers can reach the database
+
+  api:
+    build:
+      context: .
+      target: app            # not the demo stage
+    image: claimcheck:local
+    init: true               # tiny init as PID 1 so stop signals reach the app
+    environment:
+      <<: *database-url
+    # no .env here: the API only stores claims, so it never sees the Groq key
+    ports:
+      - "8000:8000"
+    depends_on:
+      postgres:
+        condition: service_healthy
+
+  worker:
+    image: claimcheck:local
+    command: ["python", "-m", "claimcheck.worker"]
+    init: true               # without it, SIGTERM is ignored while models load (PID 1 rule)
+    env_file:
+      - path: .env
+        required: false
+    environment:
+      <<: *database-url
+      CLAUSES_FILE: /policy/arogya_sanjeevani_new_india.json
+    volumes:
+      - ./data/private/clauses:/policy:ro
+    healthcheck:
+      disable: true          # the image's HTTP health check is for the API only
+    stop_grace_period: 90s   # let the current claim finish on "docker compose stop"
+    deploy:
+      resources:
+        limits:
+          memory: 2g
+    depends_on:
+      api:
+        condition: service_healthy   # the API creates the tables first
+
+volumes:
+  pgdata:

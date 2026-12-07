@@ -1,0 +1,65 @@
+{
+  "note": "Summary copied from the console output of the dev LLM run on 30 Nov; per-deduction rows were lost because saving failed (cp1252 encoding bug, fixed afterwards).",
+  "overall": {
+    "deductions": 132,
+    "retrieval@3": 1.0,
+    "cited_correct": 0.917,
+    "cited_wrong": 0.068,
+    "not_found": 0.015,
+    "first_try_pass": 0.902
+  },
+  "by_kind": {
+    "Co-payment": [
+      20,
+      1.0,
+      1.0,
+      0.0,
+      0.0,
+      0.9
+    ],
+    "ICU above limit": [
+      3,
+      1.0,
+      0.333,
+      0.667,
+      0.0,
+      1.0
+    ],
+    "Non-payable items": [
+      75,
+      1.0,
+      0.987,
+      0.013,
+      0.0,
+      1.0
+    ],
+    "Proportionate deduction": [
+      17,
+      1.0,
+      0.882,
+      0.0,
+      0.118,
+      0.647
+    ],
+    "Room rent above limit": [
+      17,
+      1.0,
+      0.647,
+      0.353,
+      0.0,
+      0.706
+    ]
+  },
+  "by_kind_columns": [
+    "n",
+    "retrieval@3",
+    "cited_correct",
+    "cited_wrong",
+    "not_found",
+    "first_try_pass"
+  ],
+  "llm_calls": 27,
+  "tokens": 75559,
+  "seconds": 994,
+  "wrong_clause_pattern": "Room/ICU limit deductions cite 4.1 Note (proportionate rule) instead of 4.1 (the limit); 'Nebuliser Kit' cited List I #58 ('any kit with no details') instead of #38/#57."
+}

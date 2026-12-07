@@ -1,0 +1,147 @@
+canonical_item,irdai_list,status,reason,bill_category,aliases
+baby food,I,non_payable,List I: not covered under this policy,misc,
+baby utilities charges,I,non_payable,List I: not covered under this policy,misc,
+beauty services,I,non_payable,List I: not covered under this policy,misc,
+belts/braces,I,non_payable,List I: not covered under this policy,consumable,Abdominal Belt
+buds,I,non_payable,List I: not covered under this policy,consumable,Ear Buds|Cotton Buds
+cold pack/hot pack,I,non_payable,List I: not covered under this policy,consumable,Hot Pack|Cold Pack|Ice Pack
+carry bags,I,non_payable,List I: not covered under this policy,misc,Carry Bag
+email/internet charges,I,non_payable,List I: not covered under this policy,misc,Internet Charges|Wi-Fi Charges
+food charges (other than patient's diet provided by hospital),I,non_payable,List I: not covered under this policy,misc,Attendant Food|Canteen Charges
+leggings,I,non_payable,List I: not covered under this policy,consumable,Compression Leggings
+laundry charges,I,non_payable,List I: not covered under this policy,misc,Laundry|Linen Laundry Charges
+mineral water,I,non_payable,List I: not covered under this policy,misc,Packaged Drinking Water|Water Bottle
+sanitary pad,I,non_payable,List I: not covered under this policy,consumable,Sanitary Pads
+telephone charges,I,non_payable,List I: not covered under this policy,misc,Phone Charges|Telephone
+guest services,I,non_payable,List I: not covered under this policy,misc,Guest Charges
+crepe bandage,I,non_payable,List I: not covered under this policy,consumable,Crepe Bandage 10cm
+diaper of any type,I,non_payable,List I: not covered under this policy,consumable,Adult Diaper|Diapers
+eyelet collar,I,non_payable,List I: not covered under this policy,consumable,
+slings,I,non_payable,List I: not covered under this policy,consumable,Arm Sling
+blood grouping and cross matching of donors samples,I,non_payable,List I: not covered under this policy,misc,Donor Blood Grouping|Cross Matching Donor
+service charges where nursing charge also charged,I,non_payable,List I: not covered under this policy,misc,Service Charges
+television charges,I,non_payable,List I: not covered under this policy,misc,TV Charges|Television
+surcharges,I,non_payable,List I: not covered under this policy,misc,Surcharge
+attendant charges,I,non_payable,List I: not covered under this policy,misc,Attendant Charges|Attendant Fee
+extra diet of patient (other than that which forms part of bed charge),I,non_payable,List I: not covered under this policy,misc,Extra Diet|Special Diet Charges
+birth certificate,I,non_payable,List I: not covered under this policy,misc,
+certificate charges,I,non_payable,List I: not covered under this policy,misc,Certificate Fee
+courier charges,I,non_payable,List I: not covered under this policy,misc,Courier
+conveyance charges,I,non_payable,List I: not covered under this policy,misc,Conveyance
+medical certificate,I,non_payable,List I: not covered under this policy,misc,Fitness Certificate
+medical records,I,non_payable,List I: not covered under this policy,misc,Medical Records|MRD Charges
+photocopies charges,I,non_payable,List I: not covered under this policy,misc,Photocopy Charges|Xerox Charges
+mortuary charges,I,non_payable,List I: not covered under this policy,misc,
+walking aids charges,I,non_payable,List I: not covered under this policy,consumable,Walker|Walking Stick
+oxygen cylinder (for usage outside the hospital),I,non_payable,List I: not covered under this policy,consumable,Home Oxygen Cylinder
+spacer,I,non_payable,List I: not covered under this policy,consumable,Inhaler Spacer
+spirometre,I,non_payable,List I: not covered under this policy,consumable,Incentive Spirometer
+nebulizer kit,I,non_payable,List I: not covered under this policy,consumable,Nebuliser Kit
+steam inhaler,I,non_payable,List I: not covered under this policy,consumable,Steam Vaporizer
+armsling,I,non_payable,List I: not covered under this policy,consumable,Arm Sling Pouch
+thermometer,I,non_payable,List I: not covered under this policy,consumable,Digital Thermometer|Thermometer
+cervical collar,I,non_payable,List I: not covered under this policy,consumable,Soft Cervical Collar
+splint,I,non_payable,List I: not covered under this policy,consumable,Splint
+diabetic foot wear,I,non_payable,List I: not covered under this policy,consumable,Diabetic Footwear
+knee braces (long/short/hinged),I,non_payable,List I: not covered under this policy,consumable,Knee Brace
+knee immobilizer/shoulder immobilizer,I,non_payable,List I: not covered under this policy,consumable,Knee Immobilizer|Shoulder Immobilizer
+lumbo sacral belt,I,non_payable,List I: not covered under this policy,consumable,LS Belt|Lumbar Belt
+nimbus bed or water or air bed charges,I,non_payable,List I: not covered under this policy,misc,Air Bed Charges|Water Bed
+ambulance collar,I,non_payable,List I: not covered under this policy,consumable,
+ambulance equipment,I,non_payable,List I: not covered under this policy,consumable,
+abdominal binder,I,non_payable,List I: not covered under this policy,consumable,Abdominal Binder
+private nurses charges - special nursing charges,I,non_payable,List I: not covered under this policy,misc,Special Nursing Charges|Private Nurse
+sugar free tablets,I,non_payable,List I: not covered under this policy,consumable,Sugar Free
+"creams powders lotions (toiletries are not payable, only prescribed medical pharmaceuticals payable)",I,non_payable,List I: not covered under this policy,consumable,Toiletry Kit|Soap and Toiletries|Body Lotion
+ecg electrodes,I,non_payable,List I: not covered under this policy,consumable,ECG Electrodes
+gloves,I,non_payable,List I: not covered under this policy,consumable,Gloves Sterile|Surgical Gloves|STERILE GLOVES|Examination Gloves
+nebulisation kit,I,non_payable,List I: not covered under this policy,consumable,Nebulisation Kit
+"any kit with no details mentioned (delivery kit, orthokit, recovery kit, etc.)",I,non_payable,List I: not covered under this policy,consumable,Delivery Kit|Recovery Kit|Ortho Kit
+kidney tray,I,non_payable,List I: not covered under this policy,consumable,Kidney Tray
+mask,I,non_payable,List I: not covered under this policy,consumable,Surgical Mask|N95 Mask
+ounce glass,I,non_payable,List I: not covered under this policy,consumable,Ounce Glass
+oxygen mask,I,non_payable,List I: not covered under this policy,consumable,Oxygen Mask
+pelvic traction belt,I,non_payable,List I: not covered under this policy,consumable,Pelvic Traction
+pan can,I,non_payable,List I: not covered under this policy,consumable,
+trolly cover,I,non_payable,List I: not covered under this policy,consumable,Trolley Cover
+"urometer, urine jug",I,non_payable,List I: not covered under this policy,consumable,Urometer|Urine Jug
+ambulance,I,non_payable,List I: not covered under this policy,misc,Ambulance Charges
+vasofix safety,I,non_payable,List I: not covered under this policy,consumable,Vasofix Safety Cannula
+baby charges (unless specified/indicated),II,non_payable,List II: included in room charges; not billable separately,misc,
+hand wash,II,non_payable,List II: included in room charges; not billable separately,consumable,Hand Wash
+shoe cover,II,non_payable,List II: included in room charges; not billable separately,consumable,Shoe Covers
+caps,II,non_payable,List II: included in room charges; not billable separately,consumable,Disposable Cap
+cradle charges,II,non_payable,List II: included in room charges; not billable separately,misc,
+comb,II,non_payable,List II: included in room charges; not billable separately,consumable,
+eau-de-cologne/room freshners,II,non_payable,List II: included in room charges; not billable separately,consumable,Room Freshener
+foot cover,II,non_payable,List II: included in room charges; not billable separately,consumable,Foot Covers
+gown,II,non_payable,List II: included in room charges; not billable separately,consumable,Patient Gown
+slippers,II,non_payable,List II: included in room charges; not billable separately,consumable,Slippers
+tissue paper,II,non_payable,List II: included in room charges; not billable separately,consumable,Tissue Paper|Tissue Roll
+tooth paste,II,non_payable,List II: included in room charges; not billable separately,consumable,Toothpaste
+tooth brush,II,non_payable,List II: included in room charges; not billable separately,consumable,Toothbrush
+bed pan,II,non_payable,List II: included in room charges; not billable separately,consumable,Bed Pan
+face mask,II,non_payable,List II: included in room charges; not billable separately,consumable,Face Mask
+flexi mask,II,non_payable,List II: included in room charges; not billable separately,consumable,
+hand holder,II,non_payable,List II: included in room charges; not billable separately,consumable,
+sputum cup,II,non_payable,List II: included in room charges; not billable separately,consumable,Sputum Cup
+disinfectant lotions,II,non_payable,List II: included in room charges; not billable separately,consumable,Disinfectant
+luxury tax,II,non_payable,List II: included in room charges; not billable separately,misc,Luxury Tax
+hvac,II,non_payable,List II: included in room charges; not billable separately,misc,HVAC Charges
+house keeping charges,II,non_payable,List II: included in room charges; not billable separately,misc,Housekeeping Charges
+air conditioner charges,II,non_payable,List II: included in room charges; not billable separately,misc,AC Charges
+im iv injection charges,II,non_payable,List II: included in room charges; not billable separately,misc,IV Injection Charges|IM Injection Charges
+clean sheet,II,non_payable,List II: included in room charges; not billable separately,consumable,Bed Sheet
+blanket/warmer blanket,II,non_payable,List II: included in room charges; not billable separately,consumable,Warmer Blanket
+admission kit,II,non_payable,List II: included in room charges; not billable separately,consumable,Admission Kit|Patient Admission Kit
+diabetic chart charges,II,non_payable,List II: included in room charges; not billable separately,misc,Diabetic Chart
+documentation charges/administrative expenses,II,non_payable,List II: included in room charges; not billable separately,misc,Documentation Charges|Administrative Charges
+discharge procedure charges,II,non_payable,List II: included in room charges; not billable separately,misc,Discharge Charges
+daily chart charges,II,non_payable,List II: included in room charges; not billable separately,misc,Chart Charges
+entrance pass/visitors pass charges,II,non_payable,List II: included in room charges; not billable separately,misc,Visitor Pass
+expenses related to prescription on discharge,II,non_payable,List II: included in room charges; not billable separately,misc,Discharge Medicines Prescription Charges
+file opening charges,II,non_payable,List II: included in room charges; not billable separately,misc,File Charges
+incidental expenses/misc. charges (not explained),II,non_payable,List II: included in room charges; not billable separately,misc,Miscellaneous Charges|Incidental Charges
+patient identification band/name tag,II,non_payable,List II: included in room charges; not billable separately,consumable,ID Band|Name Tag
+pulseoxymeter charges,II,non_payable,List II: included in room charges; not billable separately,misc,Pulse Oximeter Charges|SpO2 Monitoring
+hair removal cream,III,non_payable,List III: included in procedure charges; not billable separately,consumable,
+disposables razors charges (for site preparations),III,non_payable,List III: included in procedure charges; not billable separately,consumable,Disposable Razor
+eye pad,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Eye Pad
+eye sheild,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Eye Shield
+camera cover,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Camera Cover
+"dvd, cd charges",III,non_payable,List III: included in procedure charges; not billable separately,misc,CD Charges|DVD Charges
+gause soft,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Soft Gauze
+gauze,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Gauze Swabs|Gauze Pieces
+ward and theatre booking charges,III,non_payable,List III: included in procedure charges; not billable separately,misc,OT Booking Charges
+arthroscopy and endoscopy instruments,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Endoscopy Instrument Charges
+microscope cover,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Microscope Drape
+"surgical blades, harmonicscalpel, shaver",III,non_payable,List III: included in procedure charges; not billable separately,consumable,Surgical Blade|Harmonic Scalpel
+surgical drill,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Surgical Drill Charges
+eye kit,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Eye Kit
+eye drape,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Eye Drape
+x-ray film,III,non_payable,List III: included in procedure charges; not billable separately,consumable,X-Ray Film
+boyles apparatus charges,III,non_payable,List III: included in procedure charges; not billable separately,misc,Boyles Apparatus
+cotton,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Cotton Roll|Absorbent Cotton
+cotton bandage,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Cotton Bandage
+surgical tape,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Micropore Tape|Surgical Tape
+apron,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Disposable Apron
+torniquet,III,non_payable,List III: included in procedure charges; not billable separately,consumable,Tourniquet
+"orthobundle, gynaec bundle",III,non_payable,List III: included in procedure charges; not billable separately,consumable,Ortho Bundle|Gynaec Bundle
+admission/registration charges,IV,non_payable,List IV: included in cost of treatment; not billable separately,misc,Registration Charges|Admission Charges
+hospitalisation for evaluation/ diagnostic purpose,IV,non_payable,List IV: included in cost of treatment; not billable separately,misc,
+urine container,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Urine Container
+blood reservation charges and ante natal booking charges,IV,non_payable,List IV: included in cost of treatment; not billable separately,misc,Blood Reservation Charges
+bipap machine,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,BiPAP Charges
+cpap/capd equipments,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,CPAP Charges
+infusion pump - cost,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Infusion Pump Charges
+hydrogen peroxide/spirit/disinfectants etc,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Hydrogen Peroxide|Surgical Spirit
+nutrition planning charges - dietician charges - diet charges,IV,non_payable,List IV: included in cost of treatment; not billable separately,misc,Dietician Charges
+hiv kit,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,HIV Kit
+antiseptic mouthwash,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Mouthwash
+lozenges,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,
+mouth paint,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,
+vaccination charges,IV,non_payable,List IV: included in cost of treatment; not billable separately,misc,
+alcohol swabes,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Alcohol Swabs|Spirit Swabs
+scrub solution/sterillium,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Sterillium|Hand Rub
+glucometer & strips,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Glucometer Strips|Glucostrips
+urine bag,IV,non_payable,List IV: included in cost of treatment; not billable separately,consumable,Urine Bag|Uro Bag

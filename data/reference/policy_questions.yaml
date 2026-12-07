@@ -1,0 +1,40 @@
+# Retrieval test set: question -> clause IDs that correctly answer it (any one counts).
+# Clause IDs follow claimcheck/clauses.py on the New India Arogya Sanjeevani wording
+# (UIN NIAHLIP25044V022425). Questions are phrased like deduction reasons or patient
+# questions, NOT copied from the wording. Labelled by Claude, to be reviewed by the owner.
+# Tune on split: dev, report on split: heldout.
+questions:
+  - {q: "Why was my room rent cut? What is the daily limit for the room?", gold: ["4.1", "12"], split: dev}
+  - {q: "Other charges were reduced because my room was more expensive than allowed", gold: ["4.1 Note"], split: heldout}
+  - {q: "Why do I have to pay 5% of every claim myself?", gold: ["9.5", "3.13", "12"], split: dev}
+  - {q: "Limit on intensive care unit charges per day", gold: ["4.1", "12"], split: heldout}
+  - {q: "Are surgical gloves covered?", gold: ["Annexure A List I #56"], split: dev}
+  - {q: "Admission kit charged on my bill", gold: ["Annexure A List II #27"], split: heldout}
+  - {q: "Is the ambulance covered and up to how much?", gold: ["4.1.1"], split: dev}
+  - {q: "Maximum payable for cataract surgery per eye", gold: ["4.3", "12"], split: heldout}
+  - {q: "Bills from before I was admitted, like tests the week before", gold: ["4.4", "3.42", "12"], split: dev}
+  - {q: "Medicines bought after I was discharged", gold: ["4.5", "3.43", "12"], split: heldout}
+  - {q: "Ayurveda or homeopathy treatment in hospital", gold: ["4.2", "12"], split: dev}
+  - {q: "Robotic surgery and other modern treatments limit", gold: ["4.6"], split: heldout}
+  - {q: "Charges for the attendant staying with the patient", gold: ["Annexure A List I #24"], split: dev}
+  - {q: "TV in the hospital room charged separately", gold: ["Annexure A List I #22"], split: heldout}
+  - {q: "Food for family members, not the patient's diet", gold: ["Annexure A List I #9"], split: dev}
+  - {q: "Nebuliser kit on the bill", gold: ["Annexure A List I #38", "Annexure A List I #57"], split: heldout}
+  - {q: "Cotton used during the surgery", gold: ["Annexure A List III #18"], split: dev}
+  - {q: "Dietician consultation fee", gold: ["Annexure A List IV #9"], split: heldout}
+  - {q: "Urine bag on the bill", gold: ["Annexure A List IV #18"], split: dev}
+  - {q: "What do ICU charges include? Is ICU nursing part of it?", gold: ["3.29"], split: heldout}
+  - {q: "Phone calls from the hospital room", gold: ["Annexure A List I #14"], split: dev}
+  - {q: "Diapers bought for the patient", gold: ["Annexure A List I #17"], split: heldout}
+  - {q: "Registration fee at admission", gold: ["Annexure A List IV #1"], split: dev}
+  - {q: "How much does the sum insured increase every claim-free year?", gold: ["5", "3.14", "12"], split: heldout}
+  - {q: "Weight loss surgery for obesity", gold: ["7.3"], split: dev}
+  - {q: "Cosmetic surgery to improve appearance", gold: ["7.5"], split: heldout}
+  - {q: "I was admitted only for tests and evaluation, no treatment", gold: ["7.1"], split: dev}
+  - {q: "Disease I already had before buying the policy, is there a waiting period?", gold: ["6.1", "3.41", "12"], split: heldout}
+  - {q: "Must I stay at least 24 hours in hospital for the claim to be paid?", gold: ["4.1 Note", "3.23"], split: dev}
+  - {q: "Doctor consultation at a clinic without admission", gold: ["7.18", "3.40"], split: heldout}
+  - {q: "Laundry charges during the stay", gold: ["Annexure A List I #11"], split: dev}
+  - {q: "Hospital charged administrative or documentation charges", gold: ["Annexure A List II #29"], split: heldout}
+  - {q: "Oxygen mask on the bill", gold: ["Annexure A List I #62"], split: dev}
+  - {q: "Vaccination charges", gold: ["Annexure A List IV #14"], split: heldout}

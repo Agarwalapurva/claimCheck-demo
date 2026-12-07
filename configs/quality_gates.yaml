@@ -1,0 +1,17 @@
+# Minimum quality that CI enforces (scripts/quality_gate.py). No LLM calls.
+# Each floor = value measured on 7 Dec 2026 minus a small margin. Raise floors when quality
+# improves; never lower one to make a change pass.
+
+# Hash of held-out answer files 21-50 from `generate_bills.py --n 50` (seed 7). If the generator
+# changes on purpose, re-measure, then update this and the floors together.
+data_fingerprint: e123f39e86d6
+
+matching:                         # Matcher on true descriptions, held-out bills 21-50 (710 items)
+  non_payable_f1: 0.96            # measured 0.986
+  non_payable_precision: 0.98     # measured 1.000
+  non_payable_recall: 0.95        # measured 0.973
+  reference_item_accuracy: 0.98   # measured 1.000
+
+retrieval:                        # hybrid + reranker, 17 held-out questions (1 question = 0.059)
+  recall@3: 0.88                  # measured 0.941; allows one question to slip, not two
+  mrr: 0.82                       # measured 0.858

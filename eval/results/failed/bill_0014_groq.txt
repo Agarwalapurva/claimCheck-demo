@@ -1,0 +1,270 @@
+Failed after 3 attempts. Last error: 1 validation error for Bill
+  Value error, gross_total 158560.0 != sum of items 151490.0 [type=value_error, input_value={'bill_number': 'IPD/2026..., 'net_payable': 158560}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+
+{
+  "bill_number": "IPD/2026/00014",
+  "hospital_name": "Suresh Multispeciality Hospital",
+  "patient_name": "[NAME]",
+  "admission_date": "2026-03-16",
+  "discharge_date": "2026-03-23",
+  "room_type": "Private",
+  "room_rent_per_day": 7610,
+  "line_items": [
+    {
+      "description": "Room Rent - Private",
+      "category": "room",
+      "quantity": 7,
+      "rate": 7610,
+      "amount": 53270
+    },
+    {
+      "description": "Nursing Charges",
+      "category": "nursing",
+      "quantity": 7,
+      "rate": 760,
+      "amount": 5320
+    },
+    {
+      "description": "Consultant Visit - Dr. Doshi",
+      "category": "doctor",
+      "quantity": 7,
+      "rate": 870,
+      "amount": 6090
+    },
+    {
+      "description": "Thermometer",
+      "category": "misc",
+      "quantity": 2,
+      "rate": 170,
+      "amount": 340
+    },
+    {
+      "description": "TABAZEE 500",
+      "category": "pharmacy",
+      "quantity": 1,
+      "rate": 40,
+      "amount": 40
+    },
+    {
+      "description": "INU CEFTRIAX 1GM",
+      "category": "pharmacy",
+      "quantity": 3,
+      "rate": 70,
+      "amount": 210
+    },
+    {
+      "description": "TAB PAN 40",
+      "category": "pharmacy",
+      "quantity": 1,
+      "rate": 10,
+      "amount": 10
+    },
+    {
+      "description": "TABPAN 40",
+      "category": "pharmacy",
+      "quantity": 3,
+      "rate": 10,
+      "amount": 30
+    },
+    {
+      "description": "TAB AZEE 500",
+      "category": "pharmacy",
+      "quantity": 1,
+      "rate": 40,
+      "amount": 40
+    },
+    {
+      "description": "TAB PAN 40",
+      "category": "pharmacy",
+      "quantity": 2,
+      "rate": 10,
+      "amount": 20
+    },
+    {
+      "description": "CEFTRIAX 1GM",
+      "category": "pharmacy",
+      "quantity": 2,
+      "rate": 70,
+      "amount": 140
+    },
+    {
+      "description": "TABAZEE 500",
+      "category": "pharmacy",
+      "quantity": 4,
+      "rate": 40,
+      "amount": 160
+    },
+    {
+      "description": "INJ CEFTRIAX 1GM",
+      "category": "pharmacy",
+      "quantity": 1,
+      "rate": 70,
+      "amount": 70
+    },
+    {
+      "description": "Infusion Set",
+      "category": "consumable",
+      "quantity": 5,
+      "rate": 150,
+      "amount": 750
+    },
+    {
+      "description": "TAB PAN 40",
+      "category": "pharmacy",
+      "quantity": 3,
+      "rate": 10,
+      "amount": 30
+    },
+    {
+      "description": "CEFTRIAX 1GM",
+      "category": "pharmacy",
+      "quantity": 3,
+      "rate": 70,
+      "amount": 210
+    },
+    {
+      "description": "TAB AZEE 500",
+      "category": "pharmacy",
+      "quantity": 4,
+      "rate": 40,
+      "amount": 160
+    },
+    {
+      "description": "TABAZEE 500",
+      "category": "pharmacy",
+      "quantity": 4,
+      "rate": 40,
+      "amount": 160
+    },
+    {
+      "description": "TAB AZEE 500",
+      "category": "pharmacy",
+      "quantity": 4,
+      "rate": 40,
+      "amount": 160
+    },
+    {
+      "description": "ECG",
+      "category": "investigation",
+      "quantity": 1,
+      "rate": 260,
+      "amount": 260
+    },
+    {
+      "description": "Ambulance Equipment",
+      "category": "misc",
+      "quantity": 3,
+      "rate": 320,
+      "amount": 960
+    },
+    {
+      "description": "TAB PAN 40",
+      "category": "pharmacy",
+      "quantity": 1,
+      "rate": 10,
+      "amount": 10
+    },
+    {
+      "description": "Anaesthesia Charges",
+      "category": "procedure",
+      "quantity": 1,
+      "rate": 9190,
+      "amount": 9190
+    },
+    {
+      "description": "TAB PAN 40",
+      "category": "pharmacy",
+      "quantity": 1,
+      "rate": 10,
+      "amount": 10
+    },
+    {
+      "description": "Laparoscopic Appendectomy - Surgeon Fee",
+      "category": "procedure",
+      "quantity": 1,
+      "rate": 45220,
+      "amount": 45220
+    },
+    {
+      "description": "OT Charges",
+      "category": "procedure",
+      "quantity": 1,
+      "rate": 23760,
+      "amount": 23760
+    },
+    {
+      "description": "TAB AZEE 500",
+      "category": "pharmacy",
+      "quantity": 4,
+      "rate": 40,
+      "amount": 160
+    },
+    {
+      "description": "INJ CEFTRIAX 1GM",
+      "category": "pharmacy",
+      "quantity": 4,
+      "rate": 70,
+      "amount": 280
+    },
+    {
+      "description": "TAB PAN 40",
+      "category": "pharmacy",
+      "quantity": 3,
+      "rate": 10,
+      "amount": 30
+    },
+    {
+      "description": "Foley Catheter 16Fr",
+      "category": "consumable",
+      "quantity": 3,
+      "rate": 240,
+      "amount": 720
+    },
+    {
+      "description": "X-Ray Chest PA View",
+      "category": "investigation",
+      "quantity": 1,
+      "rate": 610,
+      "amount": 610
+    },
+    {
+      "description": "Blood Sugar (Random)",
+      "category": "investigation",
+      "quantity": 1,
+      "rate": 140,
+      "amount": 140
+    },
+    {
+      "description": "USG Whole Abdomen",
+      "category": "investigation",
+      "quantity": 1,
+      "rate": 2370,
+      "amount": 2370
+    },
+    {
+      "description": "FLEXI MASK",
+      "category": "consumable",
+      "quantity": 1,
+      "rate": 350,
+      "amount": 350
+    },
+    {
+      "description": "CEFTRIAX 1GM",
+      "category": "pharmacy",
+      "quantity": 1,
+      "rate": 70,
+      "amount": 70
+    },
+    {
+      "description": "CEFTRIAX 1GM",
+      "category": "pharmacy",
+      "quantity": 2,
+      "rate": 70,
+      "amount": 140
+    }
+  ],
+  "gross_total": 158560,
+  "discount": 0,
+  "net_payable": 158560
+}

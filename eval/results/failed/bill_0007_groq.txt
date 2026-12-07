@@ -1,0 +1,26 @@
+Failed after 3 attempts. Last error: 11 validation errors for Bill
+line_items.0
+  Value error, amount 75040.0 != quantity x rate for 'Room Rent - Deluxe' [type=value_error, input_value={'description': 'Room Ren... 10720, 'amount': 75040}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+line_items.1
+  Value error, amount 10010.0 != quantity x rate for 'Nursing Charges' [type=value_error, input_value={'description': 'Nursing ...: 1430, 'amount': 10010}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+line_items.2
+  Value error, amount 13160.0 != quantity x rate for 'Consultant Visit - Dr. Dhawan' [type=value_error, input_value={'description': 'Consulta...: 1880, 'amount': 13160}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+line_items.3
+  Value error, amount 640.0 != quantity x rate for 'Comb' [type=value_error, input_value={'description': 'Comb', '...te': 160, 'amount': 640}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+line_items.4
+  Value error, amount 320.0 != quantity x rate for 'Tab. Azithromycin 500mg' [type=value_error, input_value={'description': 'Tab. Azi...ate': 40, 'amount': 320}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+line_items.6
+  Value error, amount 600.0 != quantity x rate for 'Inj. Ceftriaxone 1g' [type=value_error, input_value={'description': 'Inj. Cef...te': 120, 'amount': 600}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+line_items.7
+  Value error, amount 350.0 != quantity x rate for 'IV Normal Saline 500mL' [type=value_error, input_value={'description': 'IV Norma...ate': 70, 'amount': 350}, input_type=dict]
+    For further information visit https://errors.pydantic.dev/2.14/v/value_error
+line_items.8
+  Value error, amount 540.0 != quantity x rate for 'Surgical Tape' [typ
+
+{"bill_number":"IPD/2026/00007","hospital_name":"Zachariah Multispeciality Hospital (fictional)","patient_name":"[NAME]","admission_date":"2026-06-23","discharge_date":"2026-06-30","room_type":"Deluxe","room_rent_per_day":10720,"line_items":[{"description":"Room Rent - Deluxe","category":"room","quantity":1,"rate":10720,"amount":75040},{"description":"Nursing Charges","category":"nursing","quantity":1,"rate":1430,"amount":10010},{"description":"Consultant Visit - Dr. Dhawan","category":"doctor","quantity":1,"rate":1880,"amount":13160},{"description":"Comb","category":"consumable","quantity":1,"rate":160,"amount":640},{"description":"Tab. Azithromycin 500mg","category":"pharmacy","quantity":1,"rate":40,"amount":320},{"description":"USG Whole Abdomen","category":"investigation","quantity":1,"rate":1710,"amount":1710},{"description":"Inj. Ceftriaxone 1g","category":"pharmacy","quantity":1,"rate":120,"amount":600},{"description":"IV Normal Saline 500mL","category":"pharmacy","quantity":1,"rate":70,"amount":350},{"description":"Surgical Tape","category":"consumable","quantity":1,"rate":180,"amount":540},{"description":"Oxygen Therapy Charges","category":"misc","quantity":1,"rate":860,"amount":860},{"description":"Sanitary Pads","category":"consumable","quantity":1,"rate":70,"amount":280},{"description":"Inj. Paracetamol 1g","category":"pharmacy","quantity":1,"rate":170,"amount":1360},{"description":"Suture Vicryl 2-0","category":"consumable","quantity":1,"rate":440,"amount":2200},{"description":"X-Ray Chest PA View","category":"investigation","quantity":1,"rate":770,"amount":770},{"description":"Kidney Function Test","category":"investigation","quantity":1,"rate":1030,"amount":1030},{"description":"Complete Blood Count (CBC)","category":"investigation","quantity":1,"rate":370,"amount":370},{"description":"Physiotherapy Session","category":"procedure","quantity":1,"rate":790,"amount":790}],"gross_total":110030,"discount":0,"net_payable":110030}

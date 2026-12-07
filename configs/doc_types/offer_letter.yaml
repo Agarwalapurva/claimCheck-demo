@@ -1,0 +1,6 @@
+# Fallback document type (used only if the Weekend 4 checkpoint fails).
+name: offer_letter
+description: Indian offer / appointment letter (notice, bond, CTC split, clawbacks)
+schema_model: claimcheck.schemas_offer.OfferLetter  # not written yet
+reference_files: []
+status: planned

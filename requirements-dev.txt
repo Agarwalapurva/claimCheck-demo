@@ -1,0 +1,5 @@
+# Everything for development: runtime + tests + synthetic bill generator.
+-r requirements.txt
+pytest==9.2.0
+faker==40.44.0
+reportlab==5.1.0

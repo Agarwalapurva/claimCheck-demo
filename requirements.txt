@@ -1,0 +1,15 @@
+# Runtime dependencies (what the API and worker need). Pinned so every build is the same.
+# Development extras (tests, bill generator) are in requirements-dev.txt.
+pydantic==2.14.2
+pyyaml==6.0.3
+pymupdf==2.1
+pytesseract==0.3.13
+pillow==13.0.0
+httpx==0.28.1
+python-dotenv==1.2.4
+fastembed==0.9.1
+fastapi==0.165.2
+uvicorn==0.34.0
+python-multipart==0.0.20
+sqlalchemy==2.0.36
+psycopg[binary]==3.2.3

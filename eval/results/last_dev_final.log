@@ -1,0 +1,63 @@
+Loading embedding model...
+Resuming: 20 bills already scored, 0 to go
+
+== Overall ==
+  bills                      20
+  extraction_success_rate    0.950
+  item_recall                0.940
+  item_precision             0.998
+  description_exact          0.945
+  quantity_exact             0.996
+  rate_exact                 0.996
+  amount_exact               1.000
+  category_exact             0.975
+  header_fields_exact        0.958
+  totals_exact               1.000
+  bills_fully_correct        0.900
+  status_accuracy            0.996
+  non_payable_precision      1.000
+  non_payable_recall         0.973
+  non_payable_f1             0.986
+  payout_bills               19
+  payout_exact               0.895
+  payout_mean_abs_error_rs   7.898
+  payout_max_abs_error_rs    123.500
+  payout_error_pct_of_total  0.019
+  latency_p50_ms             17963.530
+  latency_p95_ms             32545.471
+  avg_tokens_per_bill        2642.737
+  avg_llm_attempts           1.000
+
+== By layout ==
+  metric                          simple   sectioned       dated
+  bills                                6           8           6
+  extraction_success_rate          0.833       1.000       1.000
+  item_recall                      0.820       1.000       0.995
+  item_precision                   1.000       1.000       0.995
+  amount_exact                     1.000       1.000       1.000
+  category_exact                   0.971       0.994       0.962
+  totals_exact                     1.000       1.000       1.000
+  bills_fully_correct              0.833       1.000       0.833
+  non_payable_f1                   0.976       0.980       1.000
+  payout_exact                     0.800       0.875       1.000
+  payout_mean_abs_error_rs        24.700       3.321       0.000
+
+== Digital vs scanned ==
+  metric                         digital     scanned
+  bills                               14           6
+  extraction_success_rate          0.929       1.000
+  item_recall                      0.922       0.993
+  item_precision                   1.000       0.993
+  amount_exact                     1.000       1.000
+  category_exact                   0.977       0.970
+  totals_exact                     1.000       1.000
+  bills_fully_correct              0.929       0.833
+  non_payable_f1                   0.990       0.979
+  payout_exact                     0.923       0.833
+  payout_mean_abs_error_rs         9.500       4.428
+
+  Failures:
+   - bill_0005.json: ExtractionError: Failed after 3 attempts. Last error: 1 validation error for Bill
+  Value error, gross_total 68650.0 != sum of items 68380.0 [type=value_error, input_value={'bill_number': 'IPD/2026...0, 'net_payable':
+
+  Saved to eval/results/pipeline_groq_dev_final.json

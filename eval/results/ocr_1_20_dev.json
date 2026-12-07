@@ -1,0 +1,152 @@
+{
+  "none": {
+    "steps": [],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9964912280701754,
+    "row_recall": 0.9555555555555556,
+    "word_recall": 0.9367816091954023,
+    "sec_per_page": 4.713603371428429,
+    "row_recall_per_bill": {
+      "bill_0003": 1.0,
+      "bill_0004": 0.96,
+      "bill_0008": 0.9545454545454546,
+      "bill_0013": 0.8235294117647058,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  },
+  "all": {
+    "steps": [
+      "grayscale",
+      "upscale",
+      "denoise",
+      "deskew",
+      "threshold"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9263157894736842,
+    "row_recall": 0.8814814814814815,
+    "word_recall": 0.8879310344827587,
+    "sec_per_page": 4.223926785713827,
+    "row_recall_per_bill": {
+      "bill_0003": 0.8,
+      "bill_0004": 1.0,
+      "bill_0008": 0.8181818181818182,
+      "bill_0013": 0.8235294117647058,
+      "bill_0016": 0.9375,
+      "bill_0018": 0.9444444444444444
+    }
+  },
+  "all - grayscale": {
+    "steps": [
+      "upscale",
+      "denoise",
+      "deskew",
+      "threshold"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9263157894736842,
+    "row_recall": 0.8814814814814815,
+    "word_recall": 0.8879310344827587,
+    "sec_per_page": 6.394620300000107,
+    "row_recall_per_bill": {
+      "bill_0003": 0.8,
+      "bill_0004": 1.0,
+      "bill_0008": 0.8181818181818182,
+      "bill_0013": 0.8235294117647058,
+      "bill_0016": 0.9375,
+      "bill_0018": 0.9444444444444444
+    }
+  },
+  "all - upscale": {
+    "steps": [
+      "grayscale",
+      "denoise",
+      "deskew",
+      "threshold"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9263157894736842,
+    "row_recall": 0.8814814814814815,
+    "word_recall": 0.8879310344827587,
+    "sec_per_page": 4.163519642857084,
+    "row_recall_per_bill": {
+      "bill_0003": 0.8,
+      "bill_0004": 1.0,
+      "bill_0008": 0.8181818181818182,
+      "bill_0013": 0.8235294117647058,
+      "bill_0016": 0.9375,
+      "bill_0018": 0.9444444444444444
+    }
+  },
+  "all - denoise": {
+    "steps": [
+      "grayscale",
+      "upscale",
+      "deskew",
+      "threshold"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9368421052631579,
+    "row_recall": 0.8666666666666667,
+    "word_recall": 0.896551724137931,
+    "sec_per_page": 3.596367942856627,
+    "row_recall_per_bill": {
+      "bill_0003": 0.9333333333333333,
+      "bill_0004": 0.96,
+      "bill_0008": 0.7272727272727273,
+      "bill_0013": 0.8235294117647058,
+      "bill_0016": 1.0,
+      "bill_0018": 0.9444444444444444
+    }
+  },
+  "all - deskew": {
+    "steps": [
+      "grayscale",
+      "upscale",
+      "denoise",
+      "threshold"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9859649122807017,
+    "row_recall": 0.9259259259259259,
+    "word_recall": 0.9166666666666666,
+    "sec_per_page": 3.021155771428052,
+    "row_recall_per_bill": {
+      "bill_0003": 0.8666666666666667,
+      "bill_0004": 0.92,
+      "bill_0008": 0.9772727272727273,
+      "bill_0013": 0.7058823529411765,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  },
+  "all - threshold": {
+    "steps": [
+      "grayscale",
+      "upscale",
+      "denoise",
+      "deskew"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9403508771929825,
+    "row_recall": 0.8962962962962963,
+    "word_recall": 0.882183908045977,
+    "sec_per_page": 5.490519442857476,
+    "row_recall_per_bill": {
+      "bill_0003": 0.7333333333333333,
+      "bill_0004": 1.0,
+      "bill_0008": 0.8409090909090909,
+      "bill_0013": 0.8235294117647058,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  }
+}

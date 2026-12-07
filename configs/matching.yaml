@@ -1,0 +1,7 @@
+# Thresholds for deciding that a bill line IS a non-payable item.
+# Tune them with: python scripts/evaluate_matching.py --tune
+lexical_threshold: 0.7     # letter-level similarity (0..1); tuned on bills 1-25, F1 0.989 on bills 26-50 (BM25 only)
+semantic_threshold: 0.95  # embedding cosine (0..1); tuned on bills 1-25, hybrid F1 0.989 on bills 26-50
+rrf_k: 60                  # Reciprocal Rank Fusion constant (60 is the standard default)
+top_k: 10                  # candidates kept from each ranking before fusion
+rerank_top: 5              # fused candidates re-scored precisely before deciding

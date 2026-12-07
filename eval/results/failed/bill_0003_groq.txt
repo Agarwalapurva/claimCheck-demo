@@ -1,0 +1,21 @@
+Failed after 3 attempts. Last error: 2 validation errors for Bill
+room_rent_per_day
+  Input should be greater than 0 [type=greater_than, input_value=0, input_type=int]
+    For further information visit https://errors.pydantic.dev/2.14/v/greater_than
+line_items
+  List should have at least 1 item after validation, not 0 [type=too_short, input_value=[], input_type=list]
+    For further information visit https://errors.pydantic.dev/2.14/v/too_short
+
+{
+  "bill_number": "IPD/2026/00003",
+  "hospital_name": "Barad Multispeciality Hospital (fictional)",
+  "patient_name": "[NAME]",
+  "admission_date": "2026-05-10",
+  "discharge_date": "2026-05-13",
+  "room_type": "Pri",
+  "room_rent_per_day": 0,
+  "line_items": [],
+  "gross_total": 0,
+  "discount": 0,
+  "net_payable": 0
+}

@@ -1,0 +1,67 @@
+# Arogya Sanjeevani Policy (IRDAI-standard product; same terms for every insurer).
+# Values below are taken from the policy wording and insurer prospectuses listed under `sources`.
+# The payout engine must read limits from this file; never hard-code numbers.
+
+sources:
+  - name: New India Assurance Arogya Sanjeevani Policy wording (UIN NIAHLIP25044V022425, 2024-25 version), clauses 4.1, 4.1.1, 4.3-4.6, 9.5, Annexure A
+    url: https://www.newindia.co.in/assets/docs/know-more/health/arogya-sanjeevani/POLICY%20CLAUSES%20Arogya%20Sanjeevani.pdf
+    checked_on: 2026-11-28
+  - name: ICICI Lombard Arogya Sanjeevani Policy wording (UIN ICIHLIP20178V011920), clauses 4.1, 4.7, 9.3, Annexure A
+    url: https://www.icicilombard.com/docs/default-source/policy-wordings-product-brochure/arogya-sanjeevani-policy-policy-wordings.pdf
+  - name: SBI General Arogya Sanjeevani prospectus (UIN SBIHLIP20180V011920), section I.A.1
+    url: https://content.sbigeneral.in/uploads/037795a74a0649dbabac89bb341bfbb0.pdf
+  - name: New India Assurance Arogya Sanjeevani page (UIN NIAHLIP25044V022425)
+    url: https://www.newindia.co.in/health-insurance/arogya-sanjeevani-policy
+source_checked_on: 2026-11-28   # re-checked against the 2024-25 New India wording; all numbers unchanged
+
+sum_insured:
+  min: 50000
+  max: 1000000
+  step: 50000            # per New India page; check your insurer's options
+
+room_rent:                # "Room Rent, Boarding, Nursing Expenses all inclusive" (NIA cl. 4.1 a; ICICI cl. 4.1(i))
+  pct_of_sum_insured: 2
+  max_per_day: 5000
+  includes_categories: [room, nursing]   # one shared daily limit ("all inclusive")
+icu:                      # ICU / ICCU (NIA cl. 4.1 b). ICU charges include critical care nursing and intensivist (NIA def. 3.29)
+  pct_of_sum_insured: 5
+  max_per_day: 10000
+
+proportionate_deduction:  # NIA cl. 4.1 Note b; ICICI cl. 4.1 Note 2 (same text)
+  applies: true
+  rule: >
+    If admitted to a room/ICU above the eligible limit, other hospital expenses are
+    reduced in the ratio (eligible rate / actual rate).
+  # Wording: "with the exception of cost of medicines". Only medicines are exempt in the 2024-25
+  # wording; ICU/diagnostics/implants exemptions are NOT in it (secondary sources claim an IRDAI
+  # rule; unverified in primary text as of 2026-11-28), so they are report caveats, not rules.
+  exempt_categories: [pharmacy]
+
+co_payment_pct: 5         # NIA cl. 9.5 / ICICI cl. 9.3: on each and every admissible claim
+
+sub_limits:
+  cataract:
+    pct_of_sum_insured: 25
+    max_per_eye_per_policy_year: 40000   # "25% of SI or Rs 40,000, whichever is lower, per eye" (NIA cl. 4.3)
+  modern_treatments_pct_of_sum_insured: 50
+  ayush_pct_of_sum_insured: 100
+
+# Road ambulance: "subject to a maximum of Rs.2000/- per hospitalisation" (NIA cl. 4.1.1 e).
+# Annexure A List I item 67 also lists "AMBULANCE" as not covered. The owner decided the specific
+# benefit clause wins: lines matching that List I item are covered up to this cap, not rejected.
+ambulance:
+  max_per_hospitalisation: 2000
+  reference_item: ambulance          # the List I row (canonical_item in the CSV) this clause overrides
+  clause: "4.1.1 e"
+
+pre_hospitalisation_days: 30
+post_hospitalisation_days: 60
+
+# Shown with every estimate (payout engine returns them; the report prints them)
+report_caveats:
+  - Estimate only, not a claim decision. Your insurer's policy wording and schedule decide the claim.
+  - Proportionate deduction assumes the hospital charges differently by room category. If it does not (no differential billing), ask the insurer to waive the deduction.
+  - Some insurers and IRDAI guidance may also exempt ICU charges, diagnostics, implants and medical devices from proportionate deduction; this estimate exempts only medicines, as the policy wording says. Ask your insurer.
+  - Not included yet - sub-limits (cataract, modern treatments), cumulative bonus, and pre/post-hospitalisation expenses.
+
+non_payable_items_file: data/reference/irdai_non_payable_items.csv   # Annexure A, Lists I-IV

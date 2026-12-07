@@ -1,0 +1,98 @@
+{
+  "none": {
+    "steps": [],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9964912280701754,
+    "row_recall": 0.9555555555555556,
+    "word_recall": 0.9367816091954023,
+    "sec_per_page": 4.698950199999672,
+    "row_recall_per_bill": {
+      "bill_0003": 1.0,
+      "bill_0004": 0.96,
+      "bill_0008": 0.9545454545454546,
+      "bill_0013": 0.8235294117647058,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  },
+  "denoise": {
+    "steps": [
+      "denoise"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 1.0,
+    "row_recall": 0.9629629629629629,
+    "word_recall": 0.9367816091954023,
+    "sec_per_page": 88.72075427142825,
+    "row_recall_per_bill": {
+      "bill_0003": 1.0,
+      "bill_0004": 0.96,
+      "bill_0008": 0.9545454545454546,
+      "bill_0013": 0.8823529411764706,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  },
+  "denoise,deskew": {
+    "steps": [
+      "denoise",
+      "deskew"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 1.0,
+    "row_recall": 0.9629629629629629,
+    "word_recall": 0.9367816091954023,
+    "sec_per_page": 8.003104128571326,
+    "row_recall_per_bill": {
+      "bill_0003": 1.0,
+      "bill_0004": 0.96,
+      "bill_0008": 0.9545454545454546,
+      "bill_0013": 0.8823529411764706,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  },
+  "grayscale,denoise": {
+    "steps": [
+      "grayscale",
+      "denoise"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 1.0,
+    "row_recall": 0.9629629629629629,
+    "word_recall": 0.9367816091954023,
+    "sec_per_page": 4.016883185714375,
+    "row_recall_per_bill": {
+      "bill_0003": 1.0,
+      "bill_0004": 0.96,
+      "bill_0008": 0.9545454545454546,
+      "bill_0013": 0.8823529411764706,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  },
+  "denoise,threshold": {
+    "steps": [
+      "denoise",
+      "threshold"
+    ],
+    "bills": 6,
+    "pages": 7,
+    "number_recall": 0.9859649122807017,
+    "row_recall": 0.9259259259259259,
+    "word_recall": 0.9166666666666666,
+    "sec_per_page": 4.394242128571412,
+    "row_recall_per_bill": {
+      "bill_0003": 0.8666666666666667,
+      "bill_0004": 0.92,
+      "bill_0008": 0.9772727272727273,
+      "bill_0013": 0.7058823529411765,
+      "bill_0016": 1.0,
+      "bill_0018": 1.0
+    }
+  }
+}

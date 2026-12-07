@@ -1,0 +1,64 @@
+Loading embedding model...
+Resuming: 30 bills already scored, 0 to go
+
+== Overall ==
+  bills                      30
+  extraction_success_rate    0.967
+  item_recall                0.970
+  item_precision             0.999
+  description_exact          0.962
+  quantity_exact             0.997
+  rate_exact                 0.997
+  amount_exact               1.000
+  category_exact             0.970
+  header_fields_exact        0.966
+  totals_exact               0.977
+  bills_fully_correct        0.900
+  status_accuracy            0.994
+  non_payable_precision      1.000
+  non_payable_recall         0.954
+  non_payable_f1             0.976
+  payout_bills               29
+  payout_exact               0.828
+  payout_mean_abs_error_rs   429.638
+  payout_max_abs_error_rs    9268.970
+  payout_error_pct_of_total  1.029
+  latency_p50_ms             14809.719
+  latency_p95_ms             33610.168
+  avg_tokens_per_bill        2732.862
+  avg_llm_attempts           1.103
+
+== By layout ==
+  metric                          simple   sectioned       dated
+  bills                               13           8           9
+  extraction_success_rate          0.923       1.000       1.000
+  item_recall                      0.937       0.995       1.000
+  item_precision                   1.000       0.995       1.000
+  amount_exact                     1.000       1.000       1.000
+  category_exact                   0.950       0.989       0.981
+  totals_exact                     0.944       1.000       1.000
+  bills_fully_correct              0.846       0.875       1.000
+  non_payable_f1                   0.989       0.963       0.969
+  payout_exact                     0.833       0.875       0.778
+  payout_mean_abs_error_rs       186.584      95.175    1051.010
+
+== Digital vs scanned ==
+  metric                         digital     scanned
+  bills                               19          11
+  extraction_success_rate          1.000       0.909
+  item_recall                      1.000       0.905
+  item_precision                   1.000       0.995
+  amount_exact                     1.000       1.000
+  category_exact                   0.980       0.945
+  totals_exact                     1.000       0.933
+  bills_fully_correct              1.000       0.727
+  non_payable_f1                   0.993       0.941
+  payout_exact                     0.947       0.600
+  payout_mean_abs_error_rs        10.507    1225.986
+
+  Failures:
+   - bill_0030.json: ExtractionError: Failed after 3 attempts. Last error: 3 validation errors for Bill
+line_items.3
+  Value error, amount 22080.0 != quantity x rate for 'Consultant Visit - Dr. Gaba' [type=value_error, input_value={'descr
+
+  Saved to eval/results/pipeline_groq_heldout_final.json
