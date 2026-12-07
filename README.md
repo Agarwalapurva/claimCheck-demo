@@ -2,7 +2,7 @@
 
 [![CI](https://github.com/Agarwalapurva/claimcheck-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/Agarwalapurva/claimcheck-demo/actions/workflows/ci.yml)
 
-**Live demo:** _Hugging Face Space link (added after deployment)_ · runs on synthetic bills only
+**Live demo:** [huggingface.co/spaces/apurvaaaaa/claimcheck](https://huggingface.co/spaces/apurvaaaaa/claimcheck) · results from the real pipeline on synthetic bills
 
 Upload an itemised Indian hospital bill and ClaimCheck estimates, line by line, how much an
 **Arogya Sanjeevani** health insurance policy will pay, how much you will pay, and **why**, with
@@ -123,15 +123,20 @@ curl localhost:8000/claims/<claim_id>/report
 docker compose down                                   # add -v to delete the database
 ```
 
-**The demo (Gradio, same image as the Hugging Face Space)**
+**The demo**
+
+The [online demo](https://huggingface.co/spaces/apurvaaaaa/claimcheck) is a static page (the
+only free Hugging Face Space type): it shows the reports the real pipeline produced for 4 sample
+bills (`scripts/precompute_demo.py`), unedited; all 4 payouts match the answer key. To run any
+bill live, with upload, use the Gradio app locally:
 
 ```bash
 docker build --target demo -t claimcheck-demo .
 docker run -p 7860:7860 --env-file .env claimcheck-demo   # http://localhost:7860
-python scripts/build_space.py --upload <user>/claimcheck  # publish to Hugging Face Spaces
+python scripts/build_space.py                             # rebuild the static Space files
 ```
 
-The demo caches results for sample bills and caps live runs per day to protect the free LLM
+The live app caches results for sample bills and caps runs per day to protect the free LLM
 quota. Uploads are deleted after each run.
 
 **Evaluation**
