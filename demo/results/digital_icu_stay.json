@@ -1,0 +1,206 @@
+{
+ "title": "Digital bill with an ICU stay",
+ "pdf": "digital_icu_stay.pdf",
+ "sum_insured": 500000,
+ "generated_on": "2026-12-07",
+ "model": "openai/gpt-oss-120b",
+ "report": {
+  "sum_insured": "500000.00",
+  "billed": "24794.00",
+  "estimated_payout": "21063.02",
+  "you_pay": "3730.98",
+  "lines": [
+   {
+    "description": "Room Rent - General Ward",
+    "category": "room",
+    "billed": "4645.20",
+    "admissible": "4645.20",
+    "status": "subject_to_limit",
+    "reason": ""
+   },
+   {
+    "description": "ICU Bed Charges",
+    "category": "icu",
+    "billed": "11671.80",
+    "admissible": "10000.00",
+    "status": "subject_to_limit",
+    "reason": "ICU charged Rs 11671.80/day; eligible Rs 10000.00/day"
+   },
+   {
+    "description": "Nursing Charges",
+    "category": "nursing",
+    "billed": "1646.40",
+    "admissible": "1646.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Consultant Visit - Dr. Sura",
+    "category": "doctor",
+    "billed": "2969.40",
+    "admissible": "2969.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "INJ ONDEM 4MG",
+    "category": "pharmacy",
+    "billed": "352.80",
+    "admissible": "352.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "TAB AZEE 500",
+    "category": "pharmacy",
+    "billed": "78.40",
+    "admissible": "78.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Blood Sugar (Random)",
+    "category": "investigation",
+    "billed": "205.80",
+    "admissible": "205.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Kidney Function Test",
+    "category": "investigation",
+    "billed": "735.00",
+    "admissible": "735.00",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Liver Function Test",
+    "category": "investigation",
+    "billed": "1068.20",
+    "admissible": "1068.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "X-Ray Chest PA View",
+    "category": "investigation",
+    "billed": "460.60",
+    "admissible": "460.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Syringe 5ml",
+    "category": "consumable",
+    "billed": "9.80",
+    "admissible": "9.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Disposable Razor - 1 Pkt",
+    "category": "consumable",
+    "billed": "264.60",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: disposables razors charges (for site preparations)"
+   },
+   {
+    "description": "AC Charges",
+    "category": "misc",
+    "billed": "548.80",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: air conditioner charges"
+   },
+   {
+    "description": "Cross Matching Donor",
+    "category": "misc",
+    "billed": "137.20",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: blood grouping and cross matching of donors samples"
+   }
+  ],
+  "deductions": [
+   {
+    "kind": "Non-payable items",
+    "item": "Disposable Razor - 1 Pkt",
+    "amount": "264.60",
+    "explanation": "The clause lists disposable razors as a charge, which is not covered, so Rs 264.60 is not payable.",
+    "citation": {
+     "clause_id": "Annexure A List III #2",
+     "quote": "DISPOSABLES RAZORS CHARGES (for site preparations)"
+    },
+    "cited": "cl. Annexure A List III #2: \"DISPOSABLES RAZORS CHARGES (for site preparations)\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "AC Charges",
+    "amount": "548.80",
+    "explanation": "The clause lists air‑conditioner charges as a non‑payable item, therefore Rs 548.80 is not payable.",
+    "citation": {
+     "clause_id": "Annexure A List II #23",
+     "quote": "AIR CONDITIONER CHARGES"
+    },
+    "cited": "cl. Annexure A List II #23: \"AIR CONDITIONER CHARGES\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "Cross Matching Donor",
+    "amount": "137.20",
+    "explanation": "The clause specifies blood grouping and cross‑matching as a charge, which is not covered, so Rs 137.20 is not payable.",
+    "citation": {
+     "clause_id": "Annexure A List I #20",
+     "quote": "BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES"
+    },
+    "cited": "cl. Annexure A List I #20: \"BLOOD GROUPING AND CROSS MATCHING OF DONORS SAMPLES\""
+   },
+   {
+    "kind": "ICU above limit",
+    "item": "ICU above limit",
+    "amount": "1671.80",
+    "explanation": "ICU charges are limited to Rs 10,000 per day (5% of sum insured); the excess amount of Rs 1,671.80 exceeds this limit and is not payable.",
+    "citation": {
+     "clause_id": "4.1",
+     "quote": "Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day."
+    },
+    "cited": "cl. 4.1: \"Intensive Care Unit (ICU) / Intensive Cardiac Care Unit (ICCU) expenses up to 5% of sum insured subject to maximum of Rs.10,000/- per day.\""
+   },
+   {
+    "kind": "Co-payment",
+    "item": "Co-payment",
+    "amount": "1108.58",
+    "explanation": "A co‑payment of 5% is applied to the claim, so Rs 1,108.58 is deducted as the co‑payment amount.",
+    "citation": {
+     "clause_id": "9.5",
+     "quote": "Co-payment Each and every claim under the Policy shall be subject to a Co-Payment of 5% applicable to claim amount admissible and payable"
+    },
+    "cited": "cl. 9.5: \"Co-payment Each and every claim under the Policy shall be subject to a Co-Payment of 5% applicable to claim amount admissible and payable\""
+   }
+  ],
+  "deductions_by_reason": {
+   "ICU above limit": "1671.80",
+   "Non-payable items": "950.60",
+   "Co-payment": "1108.58"
+  },
+  "warnings": [],
+  "caveats": [
+   "Estimate only, not a claim decision. Your insurer's policy wording and schedule decide the claim.",
+   "Proportionate deduction assumes the hospital charges differently by room category. If it does not (no differential billing), ask the insurer to waive the deduction.",
+   "Some insurers and IRDAI guidance may also exempt ICU charges, diagnostics, implants and medical devices from proportionate deduction; this estimate exempts only medicines, as the policy wording says. Ask your insurer.",
+   "Not included yet - sub-limits (cataract, modern treatments), cumulative bonus, and pre/post-hospitalisation expenses."
+  ],
+  "disclaimer": "Estimate only, not a claim decision. Your insurer decides the claim under your policy.",
+  "processing": {
+   "pages": 1,
+   "ocr_pages": 0,
+   "llm_attempts": 1,
+   "tokens": 1744,
+   "latency_ms": 17354.0
+  }
+ },
+ "answer_key_payout": "21063.02",
+ "source_bill": "synthetic held-out bill 34"
+}

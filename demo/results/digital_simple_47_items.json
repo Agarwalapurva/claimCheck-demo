@@ -1,0 +1,504 @@
+{
+ "title": "Digital bill, 47 lines, general ward",
+ "pdf": "digital_simple_47_items.pdf",
+ "sum_insured": 100000,
+ "generated_on": "2026-12-07",
+ "model": "openai/gpt-oss-120b",
+ "report": {
+  "sum_insured": "100000.00",
+  "billed": "158221.00",
+  "estimated_payout": "32950.080",
+  "you_pay": "125270.920",
+  "lines": [
+   {
+    "description": "Room Rent - Private",
+    "category": "room",
+    "billed": "63523.60",
+    "admissible": "13215.09",
+    "status": "subject_to_limit",
+    "reason": "Room + nursing Rs 9613.80/day together; eligible Rs 2000.00/day (all inclusive)"
+   },
+   {
+    "description": "Nursing Charges",
+    "category": "nursing",
+    "billed": "3773.00",
+    "admissible": "784.910",
+    "status": "payable",
+    "reason": "Room + nursing Rs 9613.80/day together; eligible Rs 2000.00/day (all inclusive)"
+   },
+   {
+    "description": "Consultant Visit - Dr. Buch",
+    "category": "doctor",
+    "billed": "17199.00",
+    "admissible": "3577.98",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Inj. Ondansetron 4mg",
+    "category": "pharmacy",
+    "billed": "29.40",
+    "admissible": "29.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Paracetamol 1g",
+    "category": "pharmacy",
+    "billed": "264.60",
+    "admissible": "264.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "ECG",
+    "category": "investigation",
+    "billed": "372.40",
+    "admissible": "77.47",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Anaesthesia Charges",
+    "category": "procedure",
+    "billed": "9359.00",
+    "admissible": "1946.99",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Foley Catheter 16Fr",
+    "category": "consumable",
+    "billed": "1117.20",
+    "admissible": "232.42",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Blood Sugar (Random)",
+    "category": "investigation",
+    "billed": "107.80",
+    "admissible": "22.43",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Inj. Paracetamol 1g",
+    "category": "pharmacy",
+    "billed": "264.60",
+    "admissible": "264.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Paracetamol 1g",
+    "category": "pharmacy",
+    "billed": "88.20",
+    "admissible": "88.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Ondansetron 4mg",
+    "category": "pharmacy",
+    "billed": "88.20",
+    "admissible": "88.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "AC Charges x 10",
+    "category": "misc",
+    "billed": "1058.40",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: air conditioner charges"
+   },
+   {
+    "description": "IV Normal Saline 500ml",
+    "category": "pharmacy",
+    "billed": "176.40",
+    "admissible": "176.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "IV Normal Saline 500ml",
+    "category": "pharmacy",
+    "billed": "58.80",
+    "admissible": "58.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Paracetamol 1g",
+    "category": "pharmacy",
+    "billed": "88.20",
+    "admissible": "88.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Tab. Azithromycin 500mg",
+    "category": "pharmacy",
+    "billed": "19.60",
+    "admissible": "19.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Ondansetron 4mg",
+    "category": "pharmacy",
+    "billed": "117.60",
+    "admissible": "117.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Tab. Azithromycin 500mg",
+    "category": "pharmacy",
+    "billed": "19.60",
+    "admissible": "19.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Tab. Azithromycin 500mg",
+    "category": "pharmacy",
+    "billed": "19.60",
+    "admissible": "19.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "IV Normal Saline 500ml",
+    "category": "pharmacy",
+    "billed": "117.60",
+    "admissible": "117.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "IV Normal Saline 500ml",
+    "category": "pharmacy",
+    "billed": "235.20",
+    "admissible": "235.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Ondansetron 4mg",
+    "category": "pharmacy",
+    "billed": "29.40",
+    "admissible": "29.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Ondansetron 4mg",
+    "category": "pharmacy",
+    "billed": "29.40",
+    "admissible": "29.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Physiotherapy Session",
+    "category": "misc",
+    "billed": "813.40",
+    "admissible": "169.22",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Tab. Azithromycin 500mg",
+    "category": "pharmacy",
+    "billed": "39.20",
+    "admissible": "39.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Paracetamol 1g",
+    "category": "pharmacy",
+    "billed": "88.20",
+    "admissible": "88.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "IV Normal Saline 500ml",
+    "category": "pharmacy",
+    "billed": "176.40",
+    "admissible": "176.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "OXYGEN MASK",
+    "category": "misc",
+    "billed": "235.20",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: oxygen mask"
+   },
+   {
+    "description": "Tab. Azithromycin 500mg",
+    "category": "pharmacy",
+    "billed": "58.80",
+    "admissible": "58.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Complete Blood Count (CBC)",
+    "category": "investigation",
+    "billed": "450.80",
+    "admissible": "93.78",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Inj. Ondansetron 4mg",
+    "category": "pharmacy",
+    "billed": "58.80",
+    "admissible": "58.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Laparoscopic Appendectomy - Surgeon Fee",
+    "category": "procedure",
+    "billed": "36524.60",
+    "admissible": "7598.37",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Inj. Ondansetron 4mg",
+    "category": "pharmacy",
+    "billed": "58.80",
+    "admissible": "58.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Syringe 5ml",
+    "category": "consumable",
+    "billed": "78.40",
+    "admissible": "16.31",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "X-Ray Chest PA View",
+    "category": "investigation",
+    "billed": "539.00",
+    "admissible": "112.13",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "OT Charges",
+    "category": "procedure",
+    "billed": "18286.80",
+    "admissible": "3804.28",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "IV Normal Saline 500ml",
+    "category": "pharmacy",
+    "billed": "176.40",
+    "admissible": "176.40",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Paracetamol 1g",
+    "category": "pharmacy",
+    "billed": "88.20",
+    "admissible": "88.20",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Abdominal Belt",
+    "category": "misc",
+    "billed": "88.20",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: belts/braces"
+   },
+   {
+    "description": "IV Normal Saline 500ml",
+    "category": "pharmacy",
+    "billed": "117.60",
+    "admissible": "117.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Inj. Paracetamol 1g",
+    "category": "pharmacy",
+    "billed": "264.60",
+    "admissible": "264.60",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Infusion Set",
+    "category": "consumable",
+    "billed": "588.00",
+    "admissible": "122.32",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 20.80% of the billed amount"
+   },
+   {
+    "description": "Tab. Azithromycin 500mg",
+    "category": "pharmacy",
+    "billed": "58.80",
+    "admissible": "58.80",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Soft Crevical Collar",
+    "category": "misc",
+    "billed": "784.00",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: cervical collar"
+   },
+   {
+    "description": "File Charges Pcs",
+    "category": "misc",
+    "billed": "411.60",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: file opening charges"
+   },
+   {
+    "description": "Tab. Azithromycin 500mg",
+    "category": "pharmacy",
+    "billed": "78.40",
+    "admissible": "78.40",
+    "status": "payable",
+    "reason": ""
+   }
+  ],
+  "deductions": [
+   {
+    "kind": "Non-payable items",
+    "item": "AC Charges x 10",
+    "amount": "1058.40",
+    "explanation": "The policy lists AIR CONDITIONER CHARGES as a non‑payable item, so the Rs 1,058.40 is not covered.",
+    "citation": {
+     "clause_id": "Annexure A List II #23",
+     "quote": "AIR CONDITIONER CHARGES"
+    },
+    "cited": "cl. Annexure A List II #23: \"AIR CONDITIONER CHARGES\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "OXYGEN MASK",
+    "amount": "235.20",
+    "explanation": "OXYGEN MASK is listed as a non‑payable item, therefore the Rs 235.20 is excluded.",
+    "citation": {
+     "clause_id": "Annexure A List I #62",
+     "quote": "OXYGEN MASK"
+    },
+    "cited": "cl. Annexure A List I #62: \"OXYGEN MASK\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "Abdominal Belt",
+    "amount": "88.20",
+    "explanation": "BELTS/ BRACES are non‑payable, so the Rs 88.20 for the Abdominal Belt is not reimbursed.",
+    "citation": {
+     "clause_id": "Annexure A List I #4",
+     "quote": "BELTS/ BRACES"
+    },
+    "cited": "cl. Annexure A List I #4: \"BELTS/ BRACES\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "Soft Crevical Collar",
+    "amount": "784.00",
+    "explanation": "CERVICAL COLLAR is a non‑payable item, thus the Rs 784.00 for the Soft Cervical Collar is denied.",
+    "citation": {
+     "clause_id": "Annexure A List I #42",
+     "quote": "CERVICAL COLLAR"
+    },
+    "cited": "cl. Annexure A List I #42: \"CERVICAL COLLAR\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "File Charges Pcs",
+    "amount": "411.60",
+    "explanation": "FILE OPENING CHARGES are excluded from payment, so the Rs 411.60 is not payable.",
+    "citation": {
+     "clause_id": "Annexure A List II #34",
+     "quote": "FILE OPENING CHARGES"
+    },
+    "cited": "cl. Annexure A List II #34: \"FILE OPENING CHARGES\""
+   },
+   {
+    "kind": "Room rent above limit",
+    "item": "Room rent above limit",
+    "amount": "53296.600",
+    "explanation": "Room rent above the 2% limit (max Rs 5000 per day) is not covered, resulting in a deduction of Rs 53,296.60.",
+    "citation": {
+     "clause_id": "4.1",
+     "quote": "up to 2% of the sum insured subject to maximum of Rs.5000/- per day"
+    },
+    "cited": "cl. 4.1: \"up to 2% of the sum insured subject to maximum of Rs.5000/- per day\""
+   },
+   {
+    "kind": "Proportionate deduction",
+    "item": "Proportionate deduction",
+    "amount": "67662.70",
+    "explanation": "When charges exceed the limit, reimbursement is reduced in the same proportion as the admissible rate, leading to a Rs 67,662.70 deduction.",
+    "citation": {
+     "clause_id": "4.1 Note",
+     "quote": "shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day"
+    },
+    "cited": "cl. 4.1 Note: \"shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day\""
+   },
+   {
+    "kind": "Co-payment",
+    "item": "Co-payment",
+    "amount": "1734.22",
+    "explanation": "A 5% co‑payment is applied to the claim, so Rs 1,734.22 is deducted.",
+    "citation": {
+     "clause_id": "9.5",
+     "quote": "Co-Payment of 5% applicable to claim amount admissible"
+    },
+    "cited": "cl. 9.5: \"Co-Payment of 5% applicable to claim amount admissible\""
+   }
+  ],
+  "deductions_by_reason": {
+   "Room rent above limit": "53296.600",
+   "Proportionate deduction": "67662.70",
+   "Non-payable items": "2577.40",
+   "Co-payment": "1734.22"
+  },
+  "warnings": [],
+  "caveats": [
+   "Estimate only, not a claim decision. Your insurer's policy wording and schedule decide the claim.",
+   "Proportionate deduction assumes the hospital charges differently by room category. If it does not (no differential billing), ask the insurer to waive the deduction.",
+   "Some insurers and IRDAI guidance may also exempt ICU charges, diagnostics, implants and medical devices from proportionate deduction; this estimate exempts only medicines, as the policy wording says. Ask your insurer.",
+   "Not included yet - sub-limits (cataract, modern treatments), cumulative bonus, and pre/post-hospitalisation expenses."
+  ],
+  "disclaimer": "Estimate only, not a claim decision. Your insurer decides the claim under your policy.",
+  "processing": {
+   "pages": 2,
+   "ocr_pages": 0,
+   "llm_attempts": 1,
+   "tokens": 3196,
+   "latency_ms": 22005.2
+  }
+ },
+ "answer_key_payout": "32950.080",
+ "source_bill": "synthetic held-out bill 21"
+}

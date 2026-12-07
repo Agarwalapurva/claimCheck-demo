@@ -1,0 +1,264 @@
+{
+ "title": "Scanned bill (read with OCR)",
+ "pdf": "scanned_bill.pdf",
+ "sum_insured": 100000,
+ "generated_on": "2026-12-07",
+ "model": "openai/gpt-oss-120b",
+ "report": {
+  "sum_insured": "100000.00",
+  "billed": "32860.50",
+  "estimated_payout": "9976.120",
+  "you_pay": "22884.380",
+  "lines": [
+   {
+    "description": "Room Rent - Private",
+    "category": "room",
+    "billed": "19038.00",
+    "admissible": "5505.49",
+    "status": "subject_to_limit",
+    "reason": "Room + nursing Rs 6916.00/day together; eligible Rs 2000.00/day (all inclusive)"
+   },
+   {
+    "description": "Nursing Charges",
+    "category": "nursing",
+    "billed": "1710.00",
+    "admissible": "494.510",
+    "status": "payable",
+    "reason": "Room + nursing Rs 6916.00/day together; eligible Rs 2000.00/day (all inclusive)"
+   },
+   {
+    "description": "Consultant Visit - Dr. Rai",
+    "category": "doctor",
+    "billed": "3477.00",
+    "admissible": "1005.49",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 28.92% of the billed amount"
+   },
+   {
+    "description": "~ INJ CEFTRIAX 1GM",
+    "category": "pharmacy",
+    "billed": "1026.00",
+    "admissible": "1026.00",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Suture Vicryl 2-0",
+    "category": "consumable",
+    "billed": "2850.00",
+    "admissible": "824.18",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 28.92% of the billed amount"
+   },
+   {
+    "description": "Knee Brace",
+    "category": "consumable",
+    "billed": "361.00",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: knee braces (long/short/hinged)"
+   },
+   {
+    "description": "Surchrage",
+    "category": "misc",
+    "billed": "323.00",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: surcharges"
+   },
+   {
+    "description": "NJ PCM 1G IV",
+    "category": "pharmacy",
+    "billed": "570.00",
+    "admissible": "570.00",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "Complete Blood Count (CBC)",
+    "category": "investigation",
+    "billed": "560.50",
+    "admissible": "162.09",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 28.92% of the billed amount"
+   },
+   {
+    "description": "Pelvic Traction",
+    "category": "procedure",
+    "billed": "370.50",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: pelvic traction belt"
+   },
+   {
+    "description": "MICROPORE TAPE",
+    "category": "consumable",
+    "billed": "57.00",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: surgical tape"
+   },
+   {
+    "description": "Liver Function Test",
+    "category": "investigation",
+    "billed": "959.50",
+    "admissible": "277.47",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 28.92% of the billed amount"
+   },
+   {
+    "description": "Blood Sugar (Random)",
+    "category": "investigation",
+    "billed": "161.50",
+    "admissible": "46.70",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 28.92% of the billed amount"
+   },
+   {
+    "description": "NS 500ML IVF",
+    "category": "pharmacy",
+    "billed": "342.00",
+    "admissible": "342.00",
+    "status": "payable",
+    "reason": ""
+   },
+   {
+    "description": "ECG",
+    "category": "investigation",
+    "billed": "380.00",
+    "admissible": "109.89",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 28.92% of the billed amount"
+   },
+   {
+    "description": "COLD PACK",
+    "category": "consumable",
+    "billed": "199.50",
+    "admissible": "0",
+    "status": "non_payable",
+    "reason": "On IRDAI non-payable list: cold pack/hot pack"
+   },
+   {
+    "description": "X-Ray Chest PA View",
+    "category": "investigation",
+    "billed": "475.00",
+    "admissible": "137.36",
+    "status": "payable",
+    "reason": "Room rent above limit: paid at 28.92% of the billed amount"
+   }
+  ],
+  "deductions": [
+   {
+    "kind": "Non-payable items",
+    "item": "Knee Brace",
+    "amount": "361.00",
+    "explanation": "Knee Brace is listed as non‑payable, so Rs 361.00 is not covered.",
+    "citation": {
+     "clause_id": "Annexure A List I #45",
+     "quote": "KNEE BRACES (LONG/ SHORT/ HINGED)"
+    },
+    "cited": "cl. Annexure A List I #45: \"KNEE BRACES (LONG/ SHORT/ HINGED)\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "Surchrage",
+    "amount": "323.00",
+    "explanation": "Surcharges are excluded from payment, therefore Rs 323.00 is not payable.",
+    "citation": {
+     "clause_id": "Annexure A List I #23",
+     "quote": "SURCHARGES"
+    },
+    "cited": "cl. Annexure A List I #23: \"SURCHARGES\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "Pelvic Traction",
+    "amount": "370.50",
+    "explanation": "Pelvic traction belt is a non‑payable item, so Rs 370.50 is denied.",
+    "citation": {
+     "clause_id": "Annexure A List I #63",
+     "quote": "PELVIC TRACTION BELT"
+    },
+    "cited": "cl. Annexure A List I #63: \"PELVIC TRACTION BELT\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "MICROPORE TAPE",
+    "amount": "57.00",
+    "explanation": "Surgical tape is excluded, thus Rs 57.00 is not reimbursed.",
+    "citation": {
+     "clause_id": "Annexure A List III #20",
+     "quote": "SURGICAL TAPE"
+    },
+    "cited": "cl. Annexure A List III #20: \"SURGICAL TAPE\""
+   },
+   {
+    "kind": "Non-payable items",
+    "item": "COLD PACK",
+    "amount": "199.50",
+    "explanation": "Cold pack falls under non‑payable items, so Rs 199.50 is not covered.",
+    "citation": {
+     "clause_id": "Annexure A List I #6",
+     "quote": "COLDPACK/HOT PACK"
+    },
+    "cited": "cl. Annexure A List I #6: \"COLDPACK/HOT PACK\""
+   },
+   {
+    "kind": "Room rent above limit",
+    "item": "Room rent above limit",
+    "amount": "14748.000",
+    "explanation": "Room rent above Rs 5000 per day is limited to that amount; the excess Rs 14,748.00 is not payable.",
+    "citation": {
+     "clause_id": "4.1",
+     "quote": "up to 2% of the sum insured subject to maximum of Rs.5000/- per day"
+    },
+    "cited": "cl. 4.1: \"up to 2% of the sum insured subject to maximum of Rs.5000/- per day\""
+   },
+   {
+    "kind": "Proportionate deduction",
+    "item": "Proportionate deduction",
+    "amount": "6300.32",
+    "explanation": "The reimbursement is applied proportionately, resulting in a payment of 28.92% of the claimed amount, leaving Rs 6,300.32 unpaid.",
+    "citation": {
+     "clause_id": "4.1 Note",
+     "quote": "shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day"
+    },
+    "cited": "cl. 4.1 Note: \"shall be effected in the same proportion as the admissible rate per day bears to the actual rate per day\""
+   },
+   {
+    "kind": "Co-payment",
+    "item": "Co-payment",
+    "amount": "525.06",
+    "explanation": "A 5% co‑payment is deducted, so Rs 525.06 is not payable.",
+    "citation": {
+     "clause_id": "9.5",
+     "quote": "Co-payment of 5% applicable to claim amount admissible"
+    },
+    "cited": "cl. 9.5: \"Co-payment of 5% applicable to claim amount admissible\""
+   }
+  ],
+  "deductions_by_reason": {
+   "Room rent above limit": "14748.000",
+   "Proportionate deduction": "6300.32",
+   "Non-payable items": "1311.00",
+   "Co-payment": "525.06"
+  },
+  "warnings": [],
+  "caveats": [
+   "Estimate only, not a claim decision. Your insurer's policy wording and schedule decide the claim.",
+   "Proportionate deduction assumes the hospital charges differently by room category. If it does not (no differential billing), ask the insurer to waive the deduction.",
+   "Some insurers and IRDAI guidance may also exempt ICU charges, diagnostics, implants and medical devices from proportionate deduction; this estimate exempts only medicines, as the policy wording says. Ask your insurer.",
+   "Not included yet - sub-limits (cataract, modern treatments), cumulative bonus, and pre/post-hospitalisation expenses."
+  ],
+  "disclaimer": "Estimate only, not a claim decision. Your insurer decides the claim under your policy.",
+  "processing": {
+   "pages": 1,
+   "ocr_pages": 1,
+   "llm_attempts": 2,
+   "tokens": 3992,
+   "latency_ms": 54914.5
+  }
+ },
+ "answer_key_payout": "9976.120",
+ "source_bill": "synthetic held-out bill 23"
+}

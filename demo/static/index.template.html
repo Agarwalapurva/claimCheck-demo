@@ -1,0 +1,212 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ClaimCheck demo</title>
+<meta name="description" content="What will Arogya Sanjeevani health insurance pay for this hospital bill? Results from the real ClaimCheck pipeline on synthetic bills.">
+<style>
+:root {
+  --bg: #f6f7f9; --card: #ffffff; --ink: #1b1f24; --muted: #5b6470; --line: #e3e6ea;
+  --accent: #1f6feb; --ok: #1a7f37; --ok-bg: #e6f4ea; --bad: #b42318; --bad-bg: #fdecea;
+  --cap: #9a6700; --cap-bg: #fff4d6; --quote: #f0f4fa; --warn-bg: #fff8e6;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #0f1216; --card: #171b21; --ink: #e6e9ed; --muted: #9aa4b1; --line: #2a3038;
+    --accent: #5b9dff; --ok: #4cc26a; --ok-bg: #13301c; --bad: #ff7b6e; --bad-bg: #3a1714;
+    --cap: #e3b341; --cap-bg: #33280c; --quote: #1d2430; --warn-bg: #2e2610;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #0f1216; --card: #171b21; --ink: #e6e9ed; --muted: #9aa4b1; --line: #2a3038;
+  --accent: #5b9dff; --ok: #4cc26a; --ok-bg: #13301c; --bad: #ff7b6e; --bad-bg: #3a1714;
+  --cap: #e3b341; --cap-bg: #33280c; --quote: #1d2430; --warn-bg: #2e2610;
+}
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--ink);
+  font: 15px/1.5 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+main { max-width: 1040px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; margin: 0 0 4px; letter-spacing: -0.01em; }
+.sub { color: var(--muted); margin: 0 0 16px; }
+.notice { background: var(--warn-bg); border: 1px solid var(--line); border-left: 4px solid var(--cap);
+  border-radius: 8px; padding: 10px 14px; margin-bottom: 20px; font-size: 0.93rem; }
+.picker { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 18px; }
+.picker button { font: inherit; padding: 8px 14px; border-radius: 999px; border: 1px solid var(--line);
+  background: var(--card); color: var(--ink); cursor: pointer; }
+.picker button[aria-pressed="true"] { border-color: var(--accent); color: var(--accent); font-weight: 600; }
+.card { background: var(--card); border: 1px solid var(--line); border-radius: 12px; padding: 18px; margin-bottom: 16px; }
+.totals { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; }
+.total .label { color: var(--muted); font-size: 0.85rem; }
+.total .value { font-size: 1.45rem; font-weight: 650; font-variant-numeric: tabular-nums; }
+.total.pays .value { color: var(--ok); }
+.meta { display: flex; flex-wrap: wrap; gap: 8px 16px; margin-top: 12px; color: var(--muted); font-size: 0.88rem; }
+.badge { display: inline-block; white-space: nowrap; padding: 2px 9px; border-radius: 999px; font-size: 0.8rem; font-weight: 600; }
+.badge.ok { background: var(--ok-bg); color: var(--ok); }
+.badge.bad { background: var(--bad-bg); color: var(--bad); }
+.badge.cap { background: var(--cap-bg); color: var(--cap); }
+a { color: var(--accent); }
+h2 { font-size: 1.05rem; margin: 0 0 10px; }
+.reasons { list-style: none; padding: 0; margin: 0; }
+.reasons li { display: grid; grid-template-columns: minmax(140px, 1fr) 2fr auto; gap: 10px; align-items: center; padding: 5px 0; }
+.bar { height: 8px; border-radius: 4px; background: var(--line); overflow: hidden; }
+.bar span { display: block; height: 100%; background: var(--bad); border-radius: 4px; }
+.amt { font-variant-numeric: tabular-nums; text-align: right; }
+.tabs { display: flex; gap: 4px; border-bottom: 1px solid var(--line); margin-bottom: 12px; }
+.tabs button { font: inherit; background: none; border: none; color: var(--muted); padding: 8px 12px;
+  border-bottom: 2px solid transparent; cursor: pointer; }
+.tabs button[aria-selected="true"] { color: var(--ink); border-bottom-color: var(--accent); font-weight: 600; }
+.tablewrap { overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: 0.9rem; }
+th, td { text-align: left; padding: 8px 6px; border-bottom: 1px solid var(--line); vertical-align: top; }
+th { color: var(--muted); font-weight: 600; font-size: 0.82rem; }
+td.num, th.num { text-align: right; font-variant-numeric: tabular-nums; white-space: nowrap; }
+td.reason { color: var(--muted); font-size: 0.85rem; }
+.ded { border-bottom: 1px solid var(--line); padding: 12px 0; }
+.ded:last-child { border-bottom: none; }
+.ded .head { display: flex; justify-content: space-between; gap: 12px; font-weight: 600; }
+.ded .kind { color: var(--muted); font-weight: 400; font-size: 0.85rem; }
+blockquote { margin: 8px 0 0; padding: 8px 12px; background: var(--quote); border-left: 3px solid var(--accent);
+  border-radius: 6px; font-size: 0.9rem; }
+blockquote .cid { font-weight: 600; }
+.notfound { color: var(--muted); font-style: italic; }
+ul.plain { margin: 6px 0 0; padding-left: 20px; color: var(--muted); font-size: 0.9rem; }
+footer { color: var(--muted); font-size: 0.88rem; }
+footer code { background: var(--quote); padding: 1px 5px; border-radius: 4px; }
+@media (max-width: 640px) {
+  .totals { grid-template-columns: 1fr; }
+  .reasons li { grid-template-columns: 1fr auto; }
+  .reasons .bar { display: none; }
+  .hide-sm { display: none; }
+}
+</style>
+</head>
+<body>
+<main>
+  <h1>ClaimCheck</h1>
+  <p class="sub">What will an IRDAI <strong>Arogya Sanjeevani</strong> health policy pay for this hospital bill, and why?</p>
+  <div class="notice"><strong>Demo with synthetic bills. Do not upload real medical bills.</strong>
+    The bills below are generated with fake patients and hospitals. The results were produced by the
+    real ClaimCheck pipeline (OCR, PII masking, LLM extraction, matching against IRDAI's non-payable
+    lists, payout rules, explanations with verified policy quotes) and saved as they came out.
+    Estimates only, not a claim decision.</div>
+
+  <div class="picker" id="picker" role="group" aria-label="Sample bill"></div>
+
+  <section class="card" id="summary"></section>
+  <section class="card" id="reasons"></section>
+
+  <section class="card">
+    <div class="tabs" role="tablist">
+      <button role="tab" id="tab-lines" aria-selected="true">Line items</button>
+      <button role="tab" id="tab-expl" aria-selected="false">Explanations with policy quotes</button>
+    </div>
+    <div id="panel-lines" class="tablewrap"></div>
+    <div id="panel-expl" hidden></div>
+  </section>
+
+  <section class="card" id="notes"></section>
+
+  <footer class="card">
+    <h2>How this works</h2>
+    Code, architecture and held-out evaluation:
+    <a href="__GITHUB__">__GITHUB_SHORT__</a>.
+    This free page can only show saved results. To run any bill live (upload, OCR, LLM):
+    <code>docker build --target demo -t claimcheck-demo .</code> then
+    <code>docker run -p 7860:7860 --env-file .env claimcheck-demo</code>.
+  </footer>
+</main>
+
+<script id="data" type="application/json">__DATA__</script>
+<script>
+(function () {
+  const samples = JSON.parse(document.getElementById("data").textContent);
+  const inr = new Intl.NumberFormat("en-IN", { style: "currency", currency: "INR", minimumFractionDigits: 2 });
+  const money = (x) => inr.format(Number(x));
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const STATUS = {
+    payable: ["Covered", "ok"], non_payable: ["Not payable", "bad"], subject_to_limit: ["Capped", "cap"],
+  };
+  const $ = (id) => document.getElementById(id);
+
+  function show(i) {
+    const s = samples[i], r = s.report, p = r.processing;
+    document.querySelectorAll("#picker button").forEach((b, j) => b.setAttribute("aria-pressed", String(j === i)));
+    try { localStorage.setItem("claimcheck-sample", String(i)); } catch (e) {}
+
+    const exact = s.answer_key_payout !== undefined &&
+      Math.abs(Number(s.answer_key_payout) - Number(r.estimated_payout)) < 0.005;
+    $("summary").innerHTML = `
+      <div class="totals">
+        <div class="total"><div class="label">Billed</div><div class="value">${money(r.billed)}</div></div>
+        <div class="total pays"><div class="label">Insurance pays (estimate)</div><div class="value">${money(r.estimated_payout)}</div></div>
+        <div class="total"><div class="label">You pay</div><div class="value">${money(r.you_pay)}</div></div>
+      </div>
+      <div class="meta">
+        <span>Sum insured ${money(r.sum_insured)}</span>
+        <span>${p.pages} page(s), ${p.ocr_pages} read with OCR</span>
+        <span>${(p.latency_ms / 1000).toFixed(0)} s to process</span>
+        <span><a href="samples/${encodeURIComponent(s.pdf)}" target="_blank" rel="noopener">Open the bill (PDF)</a></span>
+        ${s.answer_key_payout !== undefined ? (exact
+          ? `<span class="badge ok">Matches the answer key exactly</span>`
+          : `<span class="badge cap">Answer key: ${money(s.answer_key_payout)}</span>`) : ""}
+      </div>`;
+
+    const reasons = Object.entries(r.deductions_by_reason);
+    const max = Math.max(1, ...reasons.map(([, a]) => Number(a)));
+    $("reasons").innerHTML = `<h2>Why you pay ${money(r.you_pay)}</h2>` + (reasons.length
+      ? `<ul class="reasons">${reasons.map(([k, a]) => `
+          <li><span>${esc(k)}</span><span class="bar"><span style="width:${(100 * Number(a) / max).toFixed(1)}%"></span></span>
+          <span class="amt">${money(a)}</span></li>`).join("")}</ul>`
+      : `<p>Nothing was deducted.</p>`);
+
+    $("panel-lines").innerHTML = `<table>
+      <thead><tr><th>Item</th><th class="hide-sm">Category</th><th class="num">Billed</th><th class="num">Covered</th><th>Status</th><th class="hide-sm">Reason</th></tr></thead>
+      <tbody>${r.lines.map((l) => {
+        let [label, cls] = STATUS[l.status] || [l.status, "cap"];
+        if (l.status === "payable" && Number(l.admissible) < Number(l.billed)) [label, cls] = ["Partly covered", "cap"];
+        return `<tr><td>${esc(l.description)}</td><td class="hide-sm">${esc(l.category)}</td>
+          <td class="num">${money(l.billed)}</td><td class="num">${money(l.admissible)}</td>
+          <td><span class="badge ${cls}">${label}</span></td><td class="reason hide-sm">${esc(l.reason || "")}</td></tr>`;
+      }).join("")}</tbody></table>`;
+
+    $("panel-expl").innerHTML = r.deductions.length ? r.deductions.map((d) => `
+      <div class="ded">
+        <div class="head"><span>${esc(d.item)} <span class="kind">· ${esc(d.kind)}</span></span><span class="amt">${money(d.amount)}</span></div>
+        <div>${esc(d.explanation)}</div>
+        ${d.citation
+          ? `<blockquote><span class="cid">Policy clause ${esc(d.citation.clause_id)}:</span> “${esc(d.citation.quote)}”</blockquote>`
+          : `<blockquote class="notfound">${esc(d.cited)}</blockquote>`}
+      </div>`).join("") : "<p>Nothing was deducted.</p>";
+
+    const notes = [];
+    if (r.warnings.length) notes.push(`<h2>Please check</h2><ul class="plain">${r.warnings.map((w) => `<li>${esc(w)}</li>`).join("")}</ul>`);
+    if (r.caveats.length) notes.push(`<h2>Not modelled in this estimate</h2><ul class="plain">${r.caveats.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>`);
+    notes.push(`<p class="sub" style="margin:12px 0 0">${esc(r.disclaimer)} Results generated on ${esc(s.generated_on)} with ${esc(s.model)} from ${esc(s.source_bill || "a synthetic bill")}.</p>`);
+    $("notes").innerHTML = notes.join("");
+  }
+
+  function tab(which) {
+    const lines = which === "lines";
+    $("tab-lines").setAttribute("aria-selected", String(lines));
+    $("tab-expl").setAttribute("aria-selected", String(!lines));
+    $("panel-lines").hidden = !lines;
+    $("panel-expl").hidden = lines;
+  }
+  $("tab-lines").onclick = () => { tab("lines"); history.replaceState(null, "", "#"); };
+  $("tab-expl").onclick = () => { tab("expl"); history.replaceState(null, "", "#explanations"); };
+  if (location.hash === "#explanations") tab("expl");
+
+  samples.forEach((s, i) => {
+    const b = document.createElement("button");
+    b.textContent = s.title;
+    b.onclick = () => show(i);
+    $("picker").appendChild(b);
+  });
+  let start = 0;
+  try { start = Math.min(samples.length - 1, Number(localStorage.getItem("claimcheck-sample")) || 0); } catch (e) {}
+  show(start);
+})();
+</script>
+</body>
+</html>
